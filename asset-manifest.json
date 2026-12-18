@@ -1,14 +1,13 @@
 {
   "files": {
-    "main.css": "/SRT-CineLite-/static/css/main.fdc59603.css",
-    "main.js": "/SRT-CineLite-/static/js/main.61fc9b7b.js",
-    "static/media/Moviebackground.jpg": "/SRT-CineLite-/static/media/Moviebackground.7eefd96b315c98629348.jpg",
+    "main.css": "/SRT-CineLite-/static/css/main.8ab1c1a0.css",
+    "main.js": "/SRT-CineLite-/static/js/main.d53e726b.js",
     "index.html": "/SRT-CineLite-/index.html",
-    "main.fdc59603.css.map": "/SRT-CineLite-/static/css/main.fdc59603.css.map",
-    "main.61fc9b7b.js.map": "/SRT-CineLite-/static/js/main.61fc9b7b.js.map"
+    "main.8ab1c1a0.css.map": "/SRT-CineLite-/static/css/main.8ab1c1a0.css.map",
+    "main.d53e726b.js.map": "/SRT-CineLite-/static/js/main.d53e726b.js.map"
   },
   "entrypoints": [
-    "static/css/main.fdc59603.css",
-    "static/js/main.61fc9b7b.js"
+    "static/css/main.8ab1c1a0.css",
+    "static/js/main.d53e726b.js"
   ]
 }
