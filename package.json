@@ -1,7 +1,7 @@
 {
   "name": "cinelite",
   "version": "1.0.0",
-  "homepage": "https://sriramt13.github.io/SRT-CineLite-",
+  "homepage": "https://sriramt13.github.io/SRT-CineLite-/",
   "dependencies": {
     "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^6.6.3",
@@ -16,6 +16,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
   },
